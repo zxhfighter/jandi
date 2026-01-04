@@ -1,14 +1,14 @@
 {
-  "name": "kanso-replica",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "devDependencies": {
-    "vite": "^6.0.0"
-  }
+    "name": "kanso-replica",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite src --host",
+        "build": "vite build src",
+        "preview": "vite preview src"
+    },
+    "devDependencies": {
+        "vite": "^6.0.0"
+    }
 }
